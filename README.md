@@ -31,12 +31,17 @@ I build interfaces in React and TypeScript: dashboards, storefronts, and the occ
   </tr>
 </table>
 
+## Merged contribution
+
+| Pull request | What it changes |
+| :-- | :-- |
+| **[TanStack/virtual #1482](https://github.com/TanStack/virtual/pull/1482)** | Merged. A virtualizer mounted into a scroll element that is already scrolled no longer jumps to the top. The maintainer built it on top of my [#1480](https://github.com/TanStack/virtual/pull/1480) and carried my tests over; the PR credits me as co-author. |
+
 ## Open pull requests
 
 | Pull request | What it changes |
 | :-- | :-- |
 | **[testing-library/user-event #1375](https://github.com/testing-library/user-event/pull/1375)** | Ctrl+ArrowLeft/Right moves the caret by a word, and Ctrl+Backspace/Delete deletes the whole word, the way Chrome and Firefox do. |
-| **[TanStack/virtual #1480](https://github.com/TanStack/virtual/pull/1480)** | A virtualizer mounted into a scroll element that is already scrolled no longer jumps to the top. |
 | **[recharts/recharts #8635](https://github.com/recharts/recharts/pull/8635)** | `round()` no longer adds digits when rounding very large numbers, which could put `1.0000000000000001e+21` into an SVG path instead of `1e+21`. |
 
 ## Experience
